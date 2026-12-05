@@ -1,4 +1,18 @@
-# CapyProxy
+<p align="center">
+  <img src="assets/capyriver-readme-banner.svg" width="100%" alt="CapyProxy: A Windows control panel for your proxy." />
+</p>
+
+<p align="center"><strong>A Windows control panel for your proxy.</strong><br />HTTP / SOCKS5 · local bridge · Windows tray</p>
+
+<p align="center"><a href="#requirements">📋 Requirements</a> &nbsp;·&nbsp; <a href="#build-from-source">🛠️ Build</a> &nbsp;·&nbsp; <a href="#security-and-privacy">🔒 Privacy</a> &nbsp;·&nbsp; <a href="https://github.com/capyriver">🦫 CapyRiver</a></p>
+
+<p align="center">🌐 <a href="#en"><b>English</b></a> &nbsp;·&nbsp; <a href="#zh"><b>简体中文</b></a> &nbsp;·&nbsp; <a href="#ru"><b>Русский</b></a> &nbsp;·&nbsp; <a href="#kk"><b>Қазақша</b></a></p>
+
+---
+
+<a id="en"></a>
+
+## English
 
 **A small Windows desktop control panel for an upstream proxy.** CapyProxy starts and stops a local HTTP endpoint, keeps the upstream profile on the current Windows account, and can check the public IP seen by a request routed through that endpoint.
 
@@ -75,6 +89,8 @@ CapyProxy source in this repository is provided under the MIT License; see [LICE
 
 ---
 
+<a id="zh"></a>
+
 ## 简体中文
 
 **CapyProxy 是一个用于管理上游代理的 Windows 桌面小工具。** 它可以启动或停止本地 HTTP 代理入口，在当前 Windows 账户下保存上游配置，并检查通过该入口发出的请求所显示的公网 IP。
@@ -149,6 +165,8 @@ assets/         幽灵图案和 Windows 图标
 本仓库中的 CapyProxy 源码采用 MIT 许可证，详见 [LICENSE](LICENSE)。第三方软件和美术资源可能适用其他条款。
 
 ---
+
+<a id="ru"></a>
 
 ## Русский
 
@@ -225,6 +243,8 @@ GOST в репозиторий не включён. Получайте его и
 
 ---
 
+<a id="kk"></a>
+
 ## Қазақша
 
 **CapyProxy — Windows жүйесіндегі сыртқы проксиді басқаруға арналған шағын жұмыс үстелі панелі.** Ол жергілікті HTTP нүктесін іске қосып және тоқтатып, прокси профилін ағымдағы Windows тіркелгісі үшін сақтайды әрі осы нүкте арқылы жіберілген сұраудың сыртқы IP мекенжайын тексере алады.
@@ -297,3 +317,4 @@ assets/         Елестің суреті мен Windows белгішесі
 GOST репозиторийге кірмейді. Оны [go-gost/gost ресми жобасынан](https://github.com/go-gost/gost) алып, қолданар алдында ағымдағы лицензиясы мен шығарылым жазбаларын тексеріңіз. CapyProxy — GOST әзірлеушілеріне қатысы жоқ тәуелсіз жоба.
 
 Осы репозиторийдегі CapyProxy бастапқы коды MIT лицензиясымен таратылады; толық мәтіні [LICENSE](LICENSE) файлында. Үшінші тарап бағдарламалары мен графикасына бөлек шарттар қолданылуы мүмкін.
+
