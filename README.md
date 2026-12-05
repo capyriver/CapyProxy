@@ -14,6 +14,16 @@
 
 ## <img src="assets/icons/capy-sliders.svg" width="34" height="34" alt="" align="absmiddle" /> English
 
+### <img src="assets/guide/capy-rocket.svg" width="28" height="28" alt="" align="absmiddle" /> Start here: connect and verify
+
+**What it does:** CapyProxy is a Windows panel for an upstream HTTP or SOCKS5 proxy you already have permission to use. It starts a local bridge for compatible applications and restores Windows proxy settings on disconnect.
+
+**Quick start:** Install GOST 3.x separately at `C:\gost\gost.exe`. [Build the app](#build-from-source), open **Профиль**, enter your endpoint and choose **Подключить**.
+
+**Try it:** For example, point a test app at `127.0.0.1:8080` or let it use the Windows system proxy, then select **Проверить IP** to see the address reported through the bridge.
+
+**Good to know:** If it won’t connect, first check GOST’s path and the upstream host, port and protocol. An app that ignores the Windows proxy won’t use the bridge automatically. This project does not provide a proxy server or VPN service.
+
 **A small Windows desktop control panel for an upstream proxy.** CapyProxy starts and stops a local HTTP endpoint, keeps the upstream profile on the current Windows account, and can check the public IP seen by a request routed through that endpoint.
 
 > The application is a client-side controller. It does not provide proxy servers, VPN service, accounts, credentials, or guaranteed access to any website. You must supply a proxy endpoint that you are authorized to use.
@@ -99,6 +109,16 @@ CapyProxy source in this repository is provided under the MIT License; see [LICE
 
 ## <img src="assets/icons/capy-sliders.svg" width="34" height="34" alt="" align="absmiddle" /> 简体中文
 
+### <img src="assets/guide/capy-rocket.svg" width="28" height="28" alt="" align="absmiddle" /> 从这里开始：连接与验证
+
+**用途:** CapyProxy 是一个 Windows 控制面板，用于管理你有权使用的 HTTP 或 SOCKS5 上游代理。它为兼容应用启动本地桥接，断开时恢复 Windows 代理设置。
+
+**快速开始:** 单独安装 GOST 3.x，将可执行文件放在 `C:\gost\gost.exe`。[构建程序](#build-from-source)后打开 **Профиль**，填写代理地址并选择 **Подключить**。
+
+**试试看:** 例如，将测试应用的代理设为 `127.0.0.1:8080`，或让它使用 Windows 系统代理，再选择 **Проверить IP** 查看桥接请求显示的地址。
+
+**注意事项:** 连不上时，先检查 GOST 路径和上游地址、端口、协议。不使用 Windows 系统代理的应用不会自动走桥接。项目不提供代理服务器或 VPN 服务。
+
 **CapyProxy 是一个用于管理上游代理的 Windows 桌面小工具。** 它可以启动或停止本地 HTTP 代理入口，在当前 Windows 账户下保存上游配置，并检查通过该入口发出的请求所显示的公网 IP。
 
 > 本程序只是客户端控制面板，不提供代理服务器、VPN、账户、凭据，也不保证能够访问任何网站。请自行提供有权使用的代理服务。
@@ -176,6 +196,16 @@ assets/         幽灵图案和 Windows 图标
 
 ## <img src="assets/icons/capy-sliders.svg" width="34" height="34" alt="" align="absmiddle" /> Русский
 
+### <img src="assets/guide/capy-rocket.svg" width="28" height="28" alt="" align="absmiddle" /> С чего начать: подключение и проверка
+
+**Что это:** CapyProxy управляет HTTP- или SOCKS5-прокси, к которому у тебя уже есть доступ. Он запускает локальный мост для совместимых программ и возвращает прежние настройки прокси Windows после отключения.
+
+**Быстрый старт:** Установи GOST 3.x отдельно в `C:\gost\gost.exe`. [Собери приложение](#build-from-source), открой **Профиль**, введи адрес своего прокси и нажми **Подключить**.
+
+**На практике:** Например, укажи `127.0.0.1:8080` в тестовой программе или включи в ней системный прокси Windows. Нажми **Проверить IP**, чтобы увидеть адрес, который показывает запрос через мост.
+
+**Что важно:** Если не подключается, проверь путь к GOST, адрес, порт и протокол. Программа, которая игнорирует системный прокси, не пойдёт через мост автоматически. Своих прокси-серверов и VPN проект не предоставляет.
+
 **CapyProxy — небольшая настольная панель Windows для управления вышестоящим прокси.** Она запускает и останавливает локальную HTTP-точку, сохраняет профиль для текущей учётной записи Windows и проверяет внешний IP запроса, прошедшего через эту точку.
 
 > Приложение — только клиентская панель. Оно не предоставляет прокси-сервер, VPN, аккаунты или учётные данные и не гарантирует доступ к сайтам. Укажите прокси, которым вы вправе пользоваться.
@@ -252,6 +282,16 @@ GOST в репозиторий не включён. Получайте его и
 <a id="kk"></a>
 
 ## <img src="assets/icons/capy-sliders.svg" width="34" height="34" alt="" align="absmiddle" /> Қазақша
+
+### <img src="assets/guide/capy-rocket.svg" width="28" height="28" alt="" align="absmiddle" /> Осы жерден бастаңыз: қосылу және тексеру
+
+**Не істейді:** CapyProxy пайдалануға рұқсатыңыз бар HTTP немесе SOCKS5 проксиін Windows-та басқаруға арналған. Ол үйлесімді қолданбалар үшін жергілікті көпірді іске қосып, ажыратқанда Windows-тың бұрынғы прокси баптауларын қалпына келтіреді.
+
+**Жылдам бастау:** GOST 3.x бағдарламасын бөлек орнатып, `C:\gost\gost.exe` жолына қойыңыз. [Қолданбаны құрастырып](#build-from-source), **Профиль** бөлімін ашыңыз, прокси мекенжайын енгізіп, **Подключить** түймесін басыңыз.
+
+**Мысал:** Мысалы, сынақ қолданбасында `127.0.0.1:8080` мекенжайын көрсетіңіз немесе Windows жүйелік проксиін пайдаланыңыз. Содан кейін **Проверить IP** арқылы көпірден өткен сұраудың мекенжайын көріңіз.
+
+**Ескеріңіз:** Қосылмаса, GOST жолын, прокси мекенжайын, портын және протоколын тексеріңіз. Windows проксиін елемейтін қолданба көпірді автоматты түрде қолданбайды. Жоба прокси серверін не VPN қызметін ұсынбайды.
 
 **CapyProxy — Windows жүйесіндегі сыртқы проксиді басқаруға арналған шағын жұмыс үстелі панелі.** Ол жергілікті HTTP нүктесін іске қосып және тоқтатып, прокси профилін ағымдағы Windows тіркелгісі үшін сақтайды әрі осы нүкте арқылы жіберілген сұраудың сыртқы IP мекенжайын тексере алады.
 
