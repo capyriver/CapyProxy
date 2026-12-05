@@ -4,21 +4,21 @@
 
 <p align="center"><strong>A Windows control panel for your proxy.</strong><br />HTTP / SOCKS5 · local bridge · Windows tray</p>
 
-<p align="center"><a href="#requirements">📋 Requirements</a> &nbsp;·&nbsp; <a href="#build-from-source">🛠️ Build</a> &nbsp;·&nbsp; <a href="#security-and-privacy">🔒 Privacy</a> &nbsp;·&nbsp; <a href="https://github.com/capyriver">🦫 CapyRiver</a></p>
+<p align="center"><a href="#requirements"><img src="assets/icons/capy-gear.svg" width="30" height="30" alt="" align="absmiddle" /> Requirements</a> &nbsp;·&nbsp; <a href="#build-from-source"><img src="assets/icons/capy-wrench.svg" width="30" height="30" alt="" align="absmiddle" /> Build</a> &nbsp;·&nbsp; <a href="#security-and-privacy"><img src="assets/icons/capy-shield.svg" width="30" height="30" alt="" align="absmiddle" /> Privacy</a> &nbsp;·&nbsp; <a href="https://github.com/capyriver"><img src="assets/icons/capy-heart.svg" width="30" height="30" alt="" align="absmiddle" /> CapyRiver</a></p>
 
-<p align="center">🌐 <a href="#en"><b>English</b></a> &nbsp;·&nbsp; <a href="#zh"><b>简体中文</b></a> &nbsp;·&nbsp; <a href="#ru"><b>Русский</b></a> &nbsp;·&nbsp; <a href="#kk"><b>Қазақша</b></a></p>
+<p align="center"><img src="assets/icons/capy-globe.svg" width="30" height="30" alt="" align="absmiddle" /> <a href="#en"><b>English</b></a> &nbsp;·&nbsp; <a href="#zh"><b>简体中文</b></a> &nbsp;·&nbsp; <a href="#ru"><b>Русский</b></a> &nbsp;·&nbsp; <a href="#kk"><b>Қазақша</b></a></p>
 
 ---
 
 <a id="en"></a>
 
-## English
+## <img src="assets/icons/capy-sliders.svg" width="34" height="34" alt="" align="absmiddle" /> English
 
 **A small Windows desktop control panel for an upstream proxy.** CapyProxy starts and stops a local HTTP endpoint, keeps the upstream profile on the current Windows account, and can check the public IP seen by a request routed through that endpoint.
 
 > The application is a client-side controller. It does not provide proxy servers, VPN service, accounts, credentials, or guaranteed access to any website. You must supply a proxy endpoint that you are authorized to use.
 
-## What it does
+## <img src="assets/icons/capy-bolt.svg" width="30" height="30" alt="" align="absmiddle" /> What it does
 
 - Configure an upstream HTTP or SOCKS5 endpoint, including optional username and password.
 - Expose the local endpoint at `http://127.0.0.1:8080` for compatible applications.
@@ -32,14 +32,18 @@
 
 The current application interface is in Russian. This README is available in English, 简体中文, Русский and Қазақша.
 
-## Requirements
+<a id="requirements"></a>
+
+## <img src="assets/icons/capy-gear.svg" width="30" height="30" alt="" align="absmiddle" /> Requirements
 
 - Windows 10 or Windows 11.
 - .NET Framework 4.x compiler and WPF assemblies available on the machine (the build script uses the Windows Framework compiler).
 - GOST 3.x installed at `C:\gost\gost.exe`. GOST is a separate third-party program and is not bundled here.
 - A working upstream HTTP or SOCKS5 proxy that permits your use.
 
-## Build from source
+<a id="build-from-source"></a>
+
+## <img src="assets/icons/capy-wrench.svg" width="30" height="30" alt="" align="absmiddle" /> Build from source
 
 Open PowerShell in the repository directory and run:
 
@@ -50,7 +54,7 @@ Set-ExecutionPolicy -Scope Process Bypass
 
 The output is written to `dist\CapyProxy.exe`. The executable is intentionally ignored by Git; this repository publishes source and artwork, not a prebuilt binary.
 
-## First run
+## <img src="assets/icons/capy-rocket.svg" width="30" height="30" alt="" align="absmiddle" /> First run
 
 1. Install GOST separately from its official project and place `gost.exe` at `C:\gost\gost.exe`.
 2. Build and launch CapyProxy.
@@ -60,7 +64,9 @@ The output is written to `dist\CapyProxy.exe`. The executable is intentionally i
 
 The app does not switch a VPN on or off. While connected, it temporarily sets the current user's Windows proxy to `127.0.0.1:8080` and restores the previous values on disconnect or exit. Auto-start is registered for the current Windows user only.
 
-## Security and privacy
+<a id="security-and-privacy"></a>
+
+## <img src="assets/icons/capy-shield.svg" width="30" height="30" alt="" align="absmiddle" /> Security and privacy
 
 - The repository contains no proxy endpoint, username, password, API key, token, or user profile.
 - A fresh profile is blank. Credentials are entered by each user and saved locally using Windows DPAPI scoped to that Windows account.
@@ -70,7 +76,7 @@ The app does not switch a VPN on or off. While connected, it temporarily sets th
 - The current implementation passes the upstream URL to the GOST process when launching it. On a shared machine, other local users or administrators may be able to inspect process command lines. Avoid using credentials on an untrusted shared Windows account.
 - CapyProxy is not a VPN, anonymity guarantee, or anti-ban tool. Follow the proxy provider's terms and the destination service's rules.
 
-## Project layout
+## <img src="assets/icons/capy-box.svg" width="30" height="30" alt="" align="absmiddle" /> Project layout
 
 ```text
 Build.ps1       Windows build script
@@ -79,11 +85,11 @@ src/Studio.xaml WPF interface
 assets/         Ghost artwork and Windows icon
 ```
 
-## Third-party software
+## <img src="assets/icons/capy-plug.svg" width="30" height="30" alt="" align="absmiddle" /> Third-party software
 
 GOST is not included. Obtain it from the official [go-gost/gost project](https://github.com/go-gost/gost) and review its current license and release notes before use. CapyProxy is an independent project and is not affiliated with the GOST maintainers.
 
-## License
+## <img src="assets/icons/capy-doc.svg" width="30" height="30" alt="" align="absmiddle" /> License
 
 CapyProxy source in this repository is provided under the MIT License; see [LICENSE](LICENSE). Third-party software and artwork may have separate terms.
 
@@ -91,13 +97,13 @@ CapyProxy source in this repository is provided under the MIT License; see [LICE
 
 <a id="zh"></a>
 
-## 简体中文
+## <img src="assets/icons/capy-sliders.svg" width="34" height="34" alt="" align="absmiddle" /> 简体中文
 
 **CapyProxy 是一个用于管理上游代理的 Windows 桌面小工具。** 它可以启动或停止本地 HTTP 代理入口，在当前 Windows 账户下保存上游配置，并检查通过该入口发出的请求所显示的公网 IP。
 
 > 本程序只是客户端控制面板，不提供代理服务器、VPN、账户、凭据，也不保证能够访问任何网站。请自行提供有权使用的代理服务。
 
-### 功能
+### <img src="assets/icons/capy-bolt.svg" width="30" height="30" alt="" align="absmiddle" /> 功能
 
 - 配置上游 HTTP 或 SOCKS5 代理，可选填写用户名和密码。
 - 为兼容的应用提供本地入口 `http://127.0.0.1:8080`。
@@ -111,14 +117,14 @@ CapyProxy source in this repository is provided under the MIT License; see [LICE
 
 当前应用界面为俄语。本 README 提供 English、简体中文、Русский 和 Қазақша版本。
 
-### 系统要求
+### <img src="assets/icons/capy-gear.svg" width="30" height="30" alt="" align="absmiddle" /> 系统要求
 
 - Windows 10 或 Windows 11。
 - 系统可用的 .NET Framework 4.x 编译器及 WPF 程序集；构建脚本使用 Windows 自带的 Framework 编译器。
 - GOST 3.x 单独安装在 `C:\gost\gost.exe`。本仓库不包含 GOST。
 - 一个允许你使用的 HTTP 或 SOCKS5 上游代理。
 
-### 从源码构建
+### <img src="assets/icons/capy-wrench.svg" width="30" height="30" alt="" align="absmiddle" /> 从源码构建
 
 在仓库目录打开 PowerShell 并运行：
 
@@ -129,7 +135,7 @@ Set-ExecutionPolicy -Scope Process Bypass
 
 程序输出到 `dist\CapyProxy.exe`。Git 会忽略该可执行文件；本仓库发布源码和美术资源，不发布预编译程序。
 
-### 首次使用
+### <img src="assets/icons/capy-rocket.svg" width="30" height="30" alt="" align="absmiddle" /> 首次使用
 
 1. 从 GOST 官方项目单独获取并安装 GOST，将 `gost.exe` 放到 `C:\gost\gost.exe`。
 2. 构建并启动 CapyProxy。
@@ -139,7 +145,7 @@ Set-ExecutionPolicy -Scope Process Bypass
 
 本程序不会开关 VPN。连接期间，它会暂时将当前 Windows 用户的系统代理设为 `127.0.0.1:8080`，并在断开或退出时恢复原设置。自动启动只为当前 Windows 用户注册。
 
-### 安全与隐私
+### <img src="assets/icons/capy-shield.svg" width="30" height="30" alt="" align="absmiddle" /> 安全与隐私
 
 - 仓库不含代理地址、用户名、密码、API 密钥、令牌或用户配置文件。
 - 新配置为空。每位用户自行输入凭据；配置使用 Windows DPAPI 并绑定当前 Windows 账户保存在本机。
@@ -149,7 +155,7 @@ Set-ExecutionPolicy -Scope Process Bypass
 - 当前实现启动 GOST 时会把上游地址传给进程。共享电脑上的其他本地用户或管理员可能查看进程命令行；不要在不可信的共享 Windows 账户中使用凭据。
 - CapyProxy 不是 VPN，不保证匿名或避免封禁。请遵守代理服务商条款和目标服务规则。
 
-### 目录结构
+### <img src="assets/icons/capy-box.svg" width="30" height="30" alt="" align="absmiddle" /> 目录结构
 
 ```text
 Build.ps1       Windows 构建脚本
@@ -158,7 +164,7 @@ src/Studio.xaml WPF 界面
 assets/         幽灵图案和 Windows 图标
 ```
 
-### 第三方软件与许可
+### <img src="assets/icons/capy-plug.svg" width="30" height="30" alt="" align="absmiddle" /> 第三方软件与许可
 
 本仓库不包含 GOST。请从 [go-gost/gost 官方项目](https://github.com/go-gost/gost) 获取，并在使用前查看当前许可证和发行说明。CapyProxy 是独立项目，与 GOST 维护者无关联。
 
@@ -168,13 +174,13 @@ assets/         幽灵图案和 Windows 图标
 
 <a id="ru"></a>
 
-## Русский
+## <img src="assets/icons/capy-sliders.svg" width="34" height="34" alt="" align="absmiddle" /> Русский
 
 **CapyProxy — небольшая настольная панель Windows для управления вышестоящим прокси.** Она запускает и останавливает локальную HTTP-точку, сохраняет профиль для текущей учётной записи Windows и проверяет внешний IP запроса, прошедшего через эту точку.
 
 > Приложение — только клиентская панель. Оно не предоставляет прокси-сервер, VPN, аккаунты или учётные данные и не гарантирует доступ к сайтам. Укажите прокси, которым вы вправе пользоваться.
 
-### Возможности
+### <img src="assets/icons/capy-doc.svg" width="30" height="30" alt="" align="absmiddle" /> Возможности
 
 - Настройка вышестоящего HTTP- или SOCKS5-прокси с необязательными логином и паролем.
 - Локальный адрес `http://127.0.0.1:8080` для совместимых приложений.
@@ -188,14 +194,14 @@ assets/         幽灵图案和 Windows 图标
 
 Сейчас интерфейс приложения доступен на русском языке. README также переведён на English, 简体中文 и Қазақша.
 
-### Требования
+### <img src="assets/icons/capy-bolt.svg" width="30" height="30" alt="" align="absmiddle" /> Требования
 
 - Windows 10 или Windows 11.
 - Доступные в системе компилятор .NET Framework 4.x и сборки WPF; скрипт сборки использует Framework Compiler из Windows.
 - GOST 3.x, установленный отдельно по пути `C:\gost\gost.exe`. В репозитории GOST отсутствует.
 - Рабочий вышестоящий HTTP- или SOCKS5-прокси, которым разрешено пользоваться.
 
-### Сборка из исходников
+### <img src="assets/icons/capy-gear.svg" width="30" height="30" alt="" align="absmiddle" /> Сборка из исходников
 
 Откройте PowerShell в каталоге репозитория и выполните:
 
@@ -206,7 +212,7 @@ Set-ExecutionPolicy -Scope Process Bypass
 
 Результат появится в `dist\CapyProxy.exe`. Исполняемый файл исключён из Git: репозиторий публикует исходники и графику, но не готовый бинарный файл.
 
-### Первый запуск
+### <img src="assets/icons/capy-wrench.svg" width="30" height="30" alt="" align="absmiddle" /> Первый запуск
 
 1. Отдельно установите GOST из официального проекта и поместите `gost.exe` в `C:\gost\gost.exe`.
 2. Соберите и запустите CapyProxy.
@@ -216,7 +222,7 @@ Set-ExecutionPolicy -Scope Process Bypass
 
 Приложение не включает и не выключает VPN. Во время подключения оно временно задаёт системный прокси текущего пользователя Windows как `127.0.0.1:8080` и восстанавливает прежние настройки при отключении или выходе. Автозапуск регистрируется только для текущего пользователя Windows.
 
-### Безопасность и конфиденциальность
+### <img src="assets/icons/capy-rocket.svg" width="30" height="30" alt="" align="absmiddle" /> Безопасность и конфиденциальность
 
 - В репозитории нет прокси-адреса, логина, пароля, API-ключа, токена или пользовательского профиля.
 - Новый профиль пустой. Пользователь вводит свои данные самостоятельно; настройки шифруются Windows DPAPI и хранятся локально для текущей учётной записи Windows.
@@ -226,7 +232,7 @@ Set-ExecutionPolicy -Scope Process Bypass
 - Текущая реализация передаёт адрес прокси процессу GOST при запуске. Другие локальные пользователи или администраторы общего компьютера могут просматривать командную строку процесса. Не вводите учётные данные на недоверенной общей учётной записи Windows.
 - CapyProxy не является VPN, не гарантирует анонимность и не помогает гарантированно избежать блокировок. Соблюдайте условия провайдера прокси и правила сайтов.
 
-### Структура проекта
+### <img src="assets/icons/capy-shield.svg" width="30" height="30" alt="" align="absmiddle" /> Структура проекта
 
 ```text
 Build.ps1       Скрипт сборки для Windows
@@ -235,7 +241,7 @@ src/Studio.xaml Интерфейс WPF
 assets/         Изображение призрака и значок Windows
 ```
 
-### Стороннее ПО и лицензия
+### <img src="assets/icons/capy-box.svg" width="30" height="30" alt="" align="absmiddle" /> Стороннее ПО и лицензия
 
 GOST в репозиторий не включён. Получайте его из [официального проекта go-gost/gost](https://github.com/go-gost/gost) и перед использованием проверяйте актуальные лицензию и примечания к выпуску. CapyProxy — независимый проект, не связанный с сопровождающими GOST.
 
@@ -245,13 +251,13 @@ GOST в репозиторий не включён. Получайте его и
 
 <a id="kk"></a>
 
-## Қазақша
+## <img src="assets/icons/capy-sliders.svg" width="34" height="34" alt="" align="absmiddle" /> Қазақша
 
 **CapyProxy — Windows жүйесіндегі сыртқы проксиді басқаруға арналған шағын жұмыс үстелі панелі.** Ол жергілікті HTTP нүктесін іске қосып және тоқтатып, прокси профилін ағымдағы Windows тіркелгісі үшін сақтайды әрі осы нүкте арқылы жіберілген сұраудың сыртқы IP мекенжайын тексере алады.
 
 > Бұл бағдарлама тек клиенттік басқару панелі. Ол прокси серверін, VPN қызметін, тіркелгілерді немесе логин мен құпиясөзді ұсынбайды және сайттарға қолжетімділікке кепілдік бермейді. Өзіңіз пайдалануға құқығыңыз бар проксиді енгізіңіз.
 
-### Мүмкіндіктері
+### <img src="assets/icons/capy-plug.svg" width="30" height="30" alt="" align="absmiddle" /> Мүмкіндіктері
 
 - HTTP немесе SOCKS5 сыртқы проксиін және қажет болса логин мен құпиясөзді баптау.
 - Үйлесімді қолданбалар үшін `http://127.0.0.1:8080` жергілікті мекенжайын ұсыну.
@@ -265,14 +271,14 @@ GOST в репозиторий не включён. Получайте его и
 
 Қолданба интерфейсі әзірге орыс тілінде. README мәтіні English, 简体中文, Русский және Қазақша тілдерінде берілген.
 
-### Талаптар
+### <img src="assets/icons/capy-doc.svg" width="30" height="30" alt="" align="absmiddle" /> Талаптар
 
 - Windows 10 немесе Windows 11.
 - Жүйеде қолжетімді .NET Framework 4.x компиляторы және WPF жинақтары; құрастыру скрипті Windows Framework Compiler құралын пайдаланады.
 - `C:\gost\gost.exe` жолында бөлек орнатылған GOST 3.x. Бұл репозиторийде GOST жоқ.
 - Пайдалануға рұқсатыңыз бар жұмыс істейтін HTTP немесе SOCKS5 проксиі.
 
-### Бастапқы кодтан құрастыру
+### <img src="assets/icons/capy-bolt.svg" width="30" height="30" alt="" align="absmiddle" /> Бастапқы кодтан құрастыру
 
 Репозиторий қалтасындағы PowerShell терезесін ашып, орындаңыз:
 
@@ -283,7 +289,7 @@ Set-ExecutionPolicy -Scope Process Bypass
 
 Нәтиже `dist\CapyProxy.exe` жолына жазылады. Git бұл файлды елемейді: репозиторий бастапқы код пен графиканы ұсынады, дайын орындалатын файлды емес.
 
-### Алғашқы іске қосу
+### <img src="assets/icons/capy-gear.svg" width="30" height="30" alt="" align="absmiddle" /> Алғашқы іске қосу
 
 1. GOST-ты ресми жобадан бөлек орнатып, `gost.exe` файлын `C:\gost\gost.exe` жолына орналастырыңыз.
 2. CapyProxy қолданбасын құрастырып, іске қосыңыз.
@@ -293,7 +299,7 @@ Set-ExecutionPolicy -Scope Process Bypass
 
 Қолданба VPN қызметін қоспайды және өшірмейді. Қосулы кезде ағымдағы Windows пайдаланушысының жүйелік проксиін уақытша `127.0.0.1:8080` мекенжайына орнатып, ажыратқанда немесе қолданбадан шыққанда бұрынғы параметрлерді қалпына келтіреді. Автоматты іске қосу тек ағымдағы Windows пайдаланушысына орнатылады.
 
-### Қауіпсіздік және құпиялылық
+### <img src="assets/icons/capy-wrench.svg" width="30" height="30" alt="" align="absmiddle" /> Қауіпсіздік және құпиялылық
 
 - Репозиторийде прокси мекенжайы, логин, құпиясөз, API кілті, токен немесе пайдаланушы профилі жоқ.
 - Жаңа профиль бос болады. Әр пайдаланушы өз деректерін өзі енгізеді; баптаулар Windows DPAPI арқылы шифрланып, осы компьютерде ағымдағы Windows тіркелгісіне байланыстырылып сақталады.
@@ -303,7 +309,7 @@ Set-ExecutionPolicy -Scope Process Bypass
 - Қазіргі нұсқа іске қосылған кезде сыртқы прокси мекенжайын GOST процесіне береді. Ортақ компьютердегі басқа жергілікті пайдаланушылар немесе әкімшілер процестің командалық жолын көруі мүмкін. Сенімсіз ортақ Windows тіркелгісінде тіркелгі деректерін енгізбеңіз.
 - CapyProxy VPN емес, анонимдікке не бұғаттаудан айналып өтуге кепілдік бермейді. Прокси провайдерінің шарттарын және сайт ережелерін сақтаңыз.
 
-### Жоба құрылымы
+### <img src="assets/icons/capy-rocket.svg" width="30" height="30" alt="" align="absmiddle" /> Жоба құрылымы
 
 ```text
 Build.ps1       Windows құрастыру скрипті
@@ -312,7 +318,7 @@ src/Studio.xaml WPF интерфейсі
 assets/         Елестің суреті мен Windows белгішесі
 ```
 
-### Үшінші тарап бағдарламасы және лицензия
+### <img src="assets/icons/capy-shield.svg" width="30" height="30" alt="" align="absmiddle" /> Үшінші тарап бағдарламасы және лицензия
 
 GOST репозиторийге кірмейді. Оны [go-gost/gost ресми жобасынан](https://github.com/go-gost/gost) алып, қолданар алдында ағымдағы лицензиясы мен шығарылым жазбаларын тексеріңіз. CapyProxy — GOST әзірлеушілеріне қатысы жоқ тәуелсіз жоба.
 
