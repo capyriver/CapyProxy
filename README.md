@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/capyriver-readme-banner.svg" width="100%" alt="CapyProxy: A Windows control panel for your proxy." />
+  <img src="assets/capyriver-readme-banner-classic.svg" width="100%" alt="CapyProxy: A Windows control panel for your proxy." />
 </p>
 
 <p align="center"><strong>A Windows control panel for your proxy.</strong><br />HTTP / SOCKS5 · local bridge · Windows tray</p>
